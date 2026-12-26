@@ -6,3 +6,4 @@ cache/*.csv
 .Rhistory
 .RData
 .Rproj.user/
+config.ps1
