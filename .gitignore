@@ -1,0 +1,8 @@
+out/
+manual_pdfs/
+*.pdf
+*.ris
+cache/*.csv
+.Rhistory
+.RData
+.Rproj.user/
